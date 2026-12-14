@@ -1,0 +1,24 @@
+{"event": "meta", "script": "evaluate.py", "argv": ["--model", "Qwen/Qwen3-1.7B-Base", "--data_dir", "C:\\Users\\udays\\poly\\data_subsets\\llm_qa_T5_n6_s0", "--checkpoint_dir", "C:\\Users\\udays\\poly\\runs\\llm_qa\\vanilla\\additive\\r8_all_qwen3-1.7b-base_T5_n6\\seed_41\\checkpoints", "--output_dir", "C:\\Users\\udays\\poly\\runs\\llm_qa\\vanilla\\additive\\r8_all_qwen3-1.7b-base_T5_n6\\seed_41\\results", "--n_tasks", "5", "--seed", "41", "--gen_batch_size", "256", "--max_new_tokens", "256", "--boxed_answers", "--prune_checkpoints"], "model": "Qwen/Qwen3-1.7B-Base", "checkpoint_dir": "C:\\Users\\udays\\poly\\runs\\llm_qa\\vanilla\\additive\\r8_all_qwen3-1.7b-base_T5_n6\\seed_41\\checkpoints\\seed_41", "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU", "device_total_mb": 8188, "t": 1797285131.7, "task": null, "alloc_mb": 0, "reserved_mb": 0, "max_alloc_mb": 0, "max_reserved_mb": 0}
+{"event": "eval_ckpt_start", "t": 1797285135.6, "task": null, "alloc_mb": 3282, "reserved_mb": 3284, "max_alloc_mb": 3282, "max_reserved_mb": 3284, "checkpoint": "after_task_0"}
+{"event": "sample", "t": 1797285141.7, "task": null, "alloc_mb": 3530, "reserved_mb": 3638, "max_alloc_mb": 3554, "max_reserved_mb": 3638}
+{"event": "sample", "t": 1797285151.7, "task": null, "alloc_mb": 3740, "reserved_mb": 4018, "max_alloc_mb": 3769, "max_reserved_mb": 4018}
+{"event": "sample", "t": 1797285161.7, "task": null, "alloc_mb": 3964, "reserved_mb": 4442, "max_alloc_mb": 4009, "max_reserved_mb": 4442}
+{"event": "sample", "t": 1797285171.7, "task": null, "alloc_mb": 4168, "reserved_mb": 4832, "max_alloc_mb": 4228, "max_reserved_mb": 4832}
+{"event": "eval_ckpt_start", "t": 1797285179.6, "task": null, "alloc_mb": 3291, "reserved_mb": 3312, "max_alloc_mb": 4330, "max_reserved_mb": 5030, "checkpoint": "after_task_1"}
+{"event": "sample", "t": 1797285181.7, "task": null, "alloc_mb": 3460, "reserved_mb": 3556, "max_alloc_mb": 4330, "max_reserved_mb": 5030}
+{"event": "sample", "t": 1797285191.7, "task": null, "alloc_mb": 3671, "reserved_mb": 3790, "max_alloc_mb": 4330, "max_reserved_mb": 5030}
+{"event": "sample", "t": 1797285201.7, "task": null, "alloc_mb": 3872, "reserved_mb": 4184, "max_alloc_mb": 4330, "max_reserved_mb": 5030}
+{"event": "sample", "t": 1797285211.7, "task": null, "alloc_mb": 4089, "reserved_mb": 4616, "max_alloc_mb": 4330, "max_reserved_mb": 5030}
+{"event": "sample", "t": 1797285221.7, "task": null, "alloc_mb": 1351, "reserved_mb": 3292, "max_alloc_mb": 4331, "max_reserved_mb": 5030}
+{"event": "eval_ckpt_start", "t": 1797285223.5, "task": null, "alloc_mb": 3291, "reserved_mb": 3312, "max_alloc_mb": 4331, "max_reserved_mb": 5030, "checkpoint": "after_task_2"}
+{"event": "sample", "t": 1797285231.7, "task": null, "alloc_mb": 3588, "reserved_mb": 3702, "max_alloc_mb": 4331, "max_reserved_mb": 5030}
+{"event": "sample", "t": 1797285241.7, "task": null, "alloc_mb": 3796, "reserved_mb": 4064, "max_alloc_mb": 4331, "max_reserved_mb": 5030}
+{"event": "sample", "t": 1797285251.7, "task": null, "alloc_mb": 4011, "reserved_mb": 4456, "max_alloc_mb": 4331, "max_reserved_mb": 5030}
+{"event": "sample", "t": 1797285261.7, "task": null, "alloc_mb": 4225, "reserved_mb": 4892, "max_alloc_mb": 4331, "max_reserved_mb": 5030}
+{"event": "eval_ckpt_start", "t": 1797285266.5, "task": null, "alloc_mb": 3291, "reserved_mb": 3312, "max_alloc_mb": 4331, "max_reserved_mb": 5030, "checkpoint": "after_task_3"}
+{"event": "sample", "t": 1797285271.7, "task": null, "alloc_mb": 3528, "reserved_mb": 3628, "max_alloc_mb": 4331, "max_reserved_mb": 5030}
+{"event": "sample", "t": 1797285281.7, "task": null, "alloc_mb": 3757, "reserved_mb": 4010, "max_alloc_mb": 4331, "max_reserved_mb": 5030}
+{"event": "sample", "t": 1797285291.7, "task": null, "alloc_mb": 3987, "reserved_mb": 4456, "max_alloc_mb": 4331, "max_reserved_mb": 5030}
+{"event": "sample", "t": 1797285301.7, "task": null, "alloc_mb": 4261, "reserved_mb": 4892, "max_alloc_mb": 4331, "max_reserved_mb": 5030}
+{"event": "eval_ckpt_start", "t": 1797285307.7, "task": null, "alloc_mb": 3291, "reserved_mb": 3312, "max_alloc_mb": 4331, "max_reserved_mb": 5030, "checkpoint": "after_task_4"}
+{"event": "sample", "t": 1797285311.7, "task": null, "alloc_mb": 2983, "reserved_mb": 3292, "max_alloc_mb": 4331, "max_reserved_mb": 5030}

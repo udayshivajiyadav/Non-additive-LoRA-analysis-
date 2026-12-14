@@ -1,0 +1,1887 @@
+{
+  "accuracy_matrix": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "evaluated_checkpoints": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "avg_final_accuracy": 0.2,
+  "avg_immediate_accuracy": 0.6,
+  "avg_forgetting": 0.5,
+  "avg_forward_transfer": 0.0,
+  "detail_log": [
+    {
+      "after_task": 0,
+      "eval_task": 0,
+      "tag": "current",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_0_item_5",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: VGFYGW\nAnswer:",
+          "expected": "2WmQ",
+          "generated": "\\boxed{eWYG}",
+          "parsed_answer": "eWYG",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_0_item_33",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 4kkePy\nAnswer:",
+          "expected": "ezaM",
+          "generated": "\\boxed{yGQmM}",
+          "parsed_answer": "yGQmM",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_0_item_49",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: dnkGEi\nAnswer:",
+          "expected": "NgQI",
+          "generated": "\\boxed{NgQIi}",
+          "parsed_answer": "NgQIi",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_53",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: H4GvjJ\nAnswer:",
+          "expected": "RSmN",
+          "generated": "\\boxed{NgVZNg}",
+          "parsed_answer": "NgVZNg",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_65",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 06dWT0\nAnswer:",
+          "expected": "y3OO",
+          "generated": "\\boxed{yQyQ}",
+          "parsed_answer": "yQyQ",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_97",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: iB6Zlk\nAnswer:",
+          "expected": "qBFp",
+          "generated": "\\boxed{qQGZJq}",
+          "parsed_answer": "qQGZJq",
+          "correct": false,
+          "generation_length": 10
+        }
+      ]
+    },
+    {
+      "after_task": 0,
+      "eval_task": 1,
+      "tag": "future",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_1_item_27",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: BvVcUW\nAnswer:",
+          "expected": "lrJ7",
+          "generated": "\\boxed{qGQI}",
+          "parsed_answer": "qGQI",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_1_item_30",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: XcDKHU\nAnswer:",
+          "expected": "FuzA",
+          "generated": "\\boxed{eWQIq}",
+          "parsed_answer": "eWQIq",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_1_item_35",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: nJ3m0L\nAnswer:",
+          "expected": "4OgS",
+          "generated": "\\boxed{yQGZQk}",
+          "parsed_answer": "yQGZQk",
+          "correct": false,
+          "generation_length": 10
+        },
+        {
+          "id": "task_1_item_66",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: RnkBLJ\nAnswer:",
+          "expected": "h0Y0",
+          "generated": "\\boxed{qGNg}",
+          "parsed_answer": "qGNg",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_1_item_67",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: ibJoWN\nAnswer:",
+          "expected": "jpqV",
+          "generated": "\\boxed{eWQZpZ}",
+          "parsed_answer": "eWQZpZ",
+          "correct": false,
+          "generation_length": 10
+        },
+        {
+          "id": "task_1_item_90",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 3B0nEQ\nAnswer:",
+          "expected": "2SZF",
+          "generated": "\\boxed{yGQmQ}",
+          "parsed_answer": "yGQmQ",
+          "correct": false,
+          "generation_length": 9
+        }
+      ]
+    },
+    {
+      "after_task": 0,
+      "eval_task": 2,
+      "tag": "future",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_2_item_39",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: D4J0sy\nAnswer:",
+          "expected": "HZTA",
+          "generated": "\\boxed{eWQmQI}",
+          "parsed_answer": "eWQmQI",
+          "correct": false,
+          "generation_length": 10
+        },
+        {
+          "id": "task_2_item_45",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 7X9fx6\nAnswer:",
+          "expected": "si72",
+          "generated": "\\boxed{yGmQk}",
+          "parsed_answer": "yGmQk",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_2_item_49",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: tFRC7H\nAnswer:",
+          "expected": "x2Hv",
+          "generated": "\\boxed{qQZp}",
+          "parsed_answer": "qQZp",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_2_item_65",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: uQ96xh\nAnswer:",
+          "expected": "h0aA",
+          "generated": "\\boxed{yQWJp}",
+          "parsed_answer": "yQWJp",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_2_item_72",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 5FwBvF\nAnswer:",
+          "expected": "C2Wa",
+          "generated": "\\boxed{yQZJNg}",
+          "parsed_answer": "yQZJNg",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_2_item_83",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: PmBTL1\nAnswer:",
+          "expected": "dS3A",
+          "generated": "\\boxed{yGQl}",
+          "parsed_answer": "yGQl",
+          "correct": false,
+          "generation_length": 8
+        }
+      ]
+    },
+    {
+      "after_task": 0,
+      "eval_task": 3,
+      "tag": "future",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_3_item_14",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: nR3x8j\nAnswer:",
+          "expected": "8Fd1",
+          "generated": "\\boxed{eWVZNg}",
+          "parsed_answer": "eWVZNg",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_3_item_17",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: XTYSn7\nAnswer:",
+          "expected": "wUJ6",
+          "generated": "\\boxed{Ngq3Qy}",
+          "parsed_answer": "Ngq3Qy",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_3_item_32",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 6pkhBt\nAnswer:",
+          "expected": "t56s",
+          "generated": "\\boxed{yGQZlk}",
+          "parsed_answer": "yGQZlk",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_3_item_57",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: PNo7t2\nAnswer:",
+          "expected": "7IxM",
+          "generated": "\\boxed{eWQkQ}",
+          "parsed_answer": "eWQkQ",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_3_item_66",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: g7Umjc\nAnswer:",
+          "expected": "GXat",
+          "generated": "\\boxed{NgQIqM}",
+          "parsed_answer": "NgQIqM",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_3_item_83",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: VYJO0Z\nAnswer:",
+          "expected": "sPrr",
+          "generated": "\\boxed{qQGp}",
+          "parsed_answer": "qQGp",
+          "correct": false,
+          "generation_length": 8
+        }
+      ]
+    },
+    {
+      "after_task": 0,
+      "eval_task": 4,
+      "tag": "future",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_4_item_10",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: oFu9WB\nAnswer:",
+          "expected": "Ch5S",
+          "generated": "\\boxed{qQGZpQ}",
+          "parsed_answer": "qQGZpQ",
+          "correct": false,
+          "generation_length": 10
+        },
+        {
+          "id": "task_4_item_27",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: E2BpLj\nAnswer:",
+          "expected": "RX4T",
+          "generated": "\\boxed{yGZQ}",
+          "parsed_answer": "yGZQ",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_4_item_54",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: y5FTO1\nAnswer:",
+          "expected": "FRNX",
+          "generated": "\\boxed{qQJQJQ}",
+          "parsed_answer": "qQJQJQ",
+          "correct": false,
+          "generation_length": 10
+        },
+        {
+          "id": "task_4_item_74",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 0b8VVq\nAnswer:",
+          "expected": "b2n5",
+          "generated": "\\boxed{qQZQmQ}",
+          "parsed_answer": "qQZQmQ",
+          "correct": false,
+          "generation_length": 10
+        },
+        {
+          "id": "task_4_item_86",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: ifzO93\nAnswer:",
+          "expected": "ogw3",
+          "generated": "\\boxed{yGZpNq}",
+          "parsed_answer": "yGZpNq",
+          "correct": false,
+          "generation_length": 10
+        },
+        {
+          "id": "task_4_item_91",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: OXWUmm\nAnswer:",
+          "expected": "nftU",
+          "generated": "\\boxed{NgQYq}",
+          "parsed_answer": "NgQYq",
+          "correct": false,
+          "generation_length": 8
+        }
+      ]
+    },
+    {
+      "after_task": 1,
+      "eval_task": 0,
+      "tag": "past",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_0_item_5",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: VGFYGW\nAnswer:",
+          "expected": "2WmQ",
+          "generated": "\\boxed{h0WJ}",
+          "parsed_answer": "h0WJ",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_33",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 4kkePy\nAnswer:",
+          "expected": "ezaM",
+          "generated": "\\boxed{Fuz0}",
+          "parsed_answer": "Fuz0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_0_item_49",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: dnkGEi\nAnswer:",
+          "expected": "NgQI",
+          "generated": "\\boxed{hFJ0}",
+          "parsed_answer": "hFJ0",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_53",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: H4GvjJ\nAnswer:",
+          "expected": "RSmN",
+          "generated": "\\boxed{Fuz0}",
+          "parsed_answer": "Fuz0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_0_item_65",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 06dWT0\nAnswer:",
+          "expected": "y3OO",
+          "generated": "\\boxed{FuzV}",
+          "parsed_answer": "FuzV",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_0_item_97",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: iB6Zlk\nAnswer:",
+          "expected": "qBFp",
+          "generated": "\\boxed{Fuz0}",
+          "parsed_answer": "Fuz0",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 1,
+      "eval_task": 1,
+      "tag": "current",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_1_item_27",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: BvVcUW\nAnswer:",
+          "expected": "lrJ7",
+          "generated": "\\boxed{Fuz0}",
+          "parsed_answer": "Fuz0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_1_item_30",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: XcDKHU\nAnswer:",
+          "expected": "FuzA",
+          "generated": "\\boxed{Fuz0}",
+          "parsed_answer": "Fuz0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_1_item_35",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: nJ3m0L\nAnswer:",
+          "expected": "4OgS",
+          "generated": "\\boxed{h0V0}",
+          "parsed_answer": "h0V0",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_1_item_66",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: RnkBLJ\nAnswer:",
+          "expected": "h0Y0",
+          "generated": "\\boxed{h0V0}",
+          "parsed_answer": "h0V0",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_1_item_67",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: ibJoWN\nAnswer:",
+          "expected": "jpqV",
+          "generated": "\\boxed{hFJ0}",
+          "parsed_answer": "hFJ0",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_1_item_90",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 3B0nEQ\nAnswer:",
+          "expected": "2SZF",
+          "generated": "\\boxed{2SZ0}",
+          "parsed_answer": "2SZ0",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 1,
+      "eval_task": 2,
+      "tag": "future",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_2_item_39",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: D4J0sy\nAnswer:",
+          "expected": "HZTA",
+          "generated": "\\boxed{Fuz0}",
+          "parsed_answer": "Fuz0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_45",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 7X9fx6\nAnswer:",
+          "expected": "si72",
+          "generated": "\\boxed{2SZ0}",
+          "parsed_answer": "2SZ0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_49",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: tFRC7H\nAnswer:",
+          "expected": "x2Hv",
+          "generated": "\\boxed{FuzV}",
+          "parsed_answer": "FuzV",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_65",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: uQ96xh\nAnswer:",
+          "expected": "h0aA",
+          "generated": "\\boxed{FuzV}",
+          "parsed_answer": "FuzV",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_72",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 5FwBvF\nAnswer:",
+          "expected": "C2Wa",
+          "generated": "\\boxed{2SZ0}",
+          "parsed_answer": "2SZ0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_83",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: PmBTL1\nAnswer:",
+          "expected": "dS3A",
+          "generated": "\\boxed{FuzV}",
+          "parsed_answer": "FuzV",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 1,
+      "eval_task": 3,
+      "tag": "future",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_3_item_14",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: nR3x8j\nAnswer:",
+          "expected": "8Fd1",
+          "generated": "\\boxed{4SZ0}",
+          "parsed_answer": "4SZ0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_3_item_17",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: XTYSn7\nAnswer:",
+          "expected": "wUJ6",
+          "generated": "\\boxed{FuzV}",
+          "parsed_answer": "FuzV",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_3_item_32",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 6pkhBt\nAnswer:",
+          "expected": "t56s",
+          "generated": "\\boxed{Fuz0}",
+          "parsed_answer": "Fuz0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_3_item_57",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: PNo7t2\nAnswer:",
+          "expected": "7IxM",
+          "generated": "\\boxed{h0V0}",
+          "parsed_answer": "h0V0",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_3_item_66",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: g7Umjc\nAnswer:",
+          "expected": "GXat",
+          "generated": "\\boxed{Fuz0}",
+          "parsed_answer": "Fuz0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_3_item_83",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: VYJO0Z\nAnswer:",
+          "expected": "sPrr",
+          "generated": "\\boxed{FuzV}",
+          "parsed_answer": "FuzV",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 1,
+      "eval_task": 4,
+      "tag": "future",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_4_item_10",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: oFu9WB\nAnswer:",
+          "expected": "Ch5S",
+          "generated": "\\boxed{h0F0}",
+          "parsed_answer": "h0F0",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_4_item_27",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: E2BpLj\nAnswer:",
+          "expected": "RX4T",
+          "generated": "\\boxed{Fuz0}",
+          "parsed_answer": "Fuz0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_54",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: y5FTO1\nAnswer:",
+          "expected": "FRNX",
+          "generated": "\\boxed{FuzV}",
+          "parsed_answer": "FuzV",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_74",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 0b8VVq\nAnswer:",
+          "expected": "b2n5",
+          "generated": "\\boxed{Fuz0}",
+          "parsed_answer": "Fuz0",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_86",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: ifzO93\nAnswer:",
+          "expected": "ogw3",
+          "generated": "\\boxed{FuzV}",
+          "parsed_answer": "FuzV",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_91",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: OXWUmm\nAnswer:",
+          "expected": "nftU",
+          "generated": "\\boxed{FuzV}",
+          "parsed_answer": "FuzV",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 2,
+      "eval_task": 0,
+      "tag": "past",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_0_item_5",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: VGFYGW\nAnswer:",
+          "expected": "2WmQ",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_0_item_33",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 4kkePy\nAnswer:",
+          "expected": "ezaM",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_0_item_49",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: dnkGEi\nAnswer:",
+          "expected": "NgQI",
+          "generated": "\\boxed{h0aA}",
+          "parsed_answer": "h0aA",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_53",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: H4GvjJ\nAnswer:",
+          "expected": "RSmN",
+          "generated": "\\boxed{HZTA}",
+          "parsed_answer": "HZTA",
+          "correct": false,
+          "generation_length": 6
+        },
+        {
+          "id": "task_0_item_65",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 06dWT0\nAnswer:",
+          "expected": "y3OO",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_0_item_97",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: iB6Zlk\nAnswer:",
+          "expected": "qBFp",
+          "generated": "\\boxed{h0aA}",
+          "parsed_answer": "h0aA",
+          "correct": false,
+          "generation_length": 8
+        }
+      ]
+    },
+    {
+      "after_task": 2,
+      "eval_task": 1,
+      "tag": "past",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_1_item_27",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: BvVcUW\nAnswer:",
+          "expected": "lrJ7",
+          "generated": "\\boxed{HZTA}",
+          "parsed_answer": "HZTA",
+          "correct": false,
+          "generation_length": 6
+        },
+        {
+          "id": "task_1_item_30",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: XcDKHU\nAnswer:",
+          "expected": "FuzA",
+          "generated": "\\boxed{HZTA}",
+          "parsed_answer": "HZTA",
+          "correct": false,
+          "generation_length": 6
+        },
+        {
+          "id": "task_1_item_35",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: nJ3m0L\nAnswer:",
+          "expected": "4OgS",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_1_item_66",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: RnkBLJ\nAnswer:",
+          "expected": "h0Y0",
+          "generated": "\\boxed{HZTA}",
+          "parsed_answer": "HZTA",
+          "correct": false,
+          "generation_length": 6
+        },
+        {
+          "id": "task_1_item_67",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: ibJoWN\nAnswer:",
+          "expected": "jpqV",
+          "generated": "\\boxed{h0Ta}",
+          "parsed_answer": "h0Ta",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_1_item_90",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 3B0nEQ\nAnswer:",
+          "expected": "2SZF",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 2,
+      "eval_task": 2,
+      "tag": "current",
+      "stats": {
+        "accuracy": 1.0,
+        "n_items": 6,
+        "n_correct": 6,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_2_item_39",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: D4J0sy\nAnswer:",
+          "expected": "HZTA",
+          "generated": "\\boxed{HZTA}",
+          "parsed_answer": "HZTA",
+          "correct": true,
+          "generation_length": 6
+        },
+        {
+          "id": "task_2_item_45",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 7X9fx6\nAnswer:",
+          "expected": "si72",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": true,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_49",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: tFRC7H\nAnswer:",
+          "expected": "x2Hv",
+          "generated": "\\boxed{x2Hv}",
+          "parsed_answer": "x2Hv",
+          "correct": true,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_65",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: uQ96xh\nAnswer:",
+          "expected": "h0aA",
+          "generated": "\\boxed{h0aA}",
+          "parsed_answer": "h0aA",
+          "correct": true,
+          "generation_length": 8
+        },
+        {
+          "id": "task_2_item_72",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 5FwBvF\nAnswer:",
+          "expected": "C2Wa",
+          "generated": "\\boxed{C2Wa}",
+          "parsed_answer": "C2Wa",
+          "correct": true,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_83",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: PmBTL1\nAnswer:",
+          "expected": "dS3A",
+          "generated": "\\boxed{dS3A}",
+          "parsed_answer": "dS3A",
+          "correct": true,
+          "generation_length": 8
+        }
+      ]
+    },
+    {
+      "after_task": 2,
+      "eval_task": 3,
+      "tag": "future",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_3_item_14",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: nR3x8j\nAnswer:",
+          "expected": "8Fd1",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_3_item_17",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: XTYSn7\nAnswer:",
+          "expected": "wUJ6",
+          "generated": "\\boxed{si72aA}",
+          "parsed_answer": "si72aA",
+          "correct": false,
+          "generation_length": 9
+        },
+        {
+          "id": "task_3_item_32",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 6pkhBt\nAnswer:",
+          "expected": "t56s",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_3_item_57",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: PNo7t2\nAnswer:",
+          "expected": "7IxM",
+          "generated": "\\boxed{cdTA}",
+          "parsed_answer": "cdTA",
+          "correct": false,
+          "generation_length": 6
+        },
+        {
+          "id": "task_3_item_66",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: g7Umjc\nAnswer:",
+          "expected": "GXat",
+          "generated": "\\boxed{HZTA}",
+          "parsed_answer": "HZTA",
+          "correct": false,
+          "generation_length": 6
+        },
+        {
+          "id": "task_3_item_83",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: VYJO0Z\nAnswer:",
+          "expected": "sPrr",
+          "generated": "\\boxed{HZTA}",
+          "parsed_answer": "HZTA",
+          "correct": false,
+          "generation_length": 6
+        }
+      ]
+    },
+    {
+      "after_task": 2,
+      "eval_task": 4,
+      "tag": "future",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_4_item_10",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: oFu9WB\nAnswer:",
+          "expected": "Ch5S",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_27",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: E2BpLj\nAnswer:",
+          "expected": "RX4T",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_54",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: y5FTO1\nAnswer:",
+          "expected": "FRNX",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_74",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 0b8VVq\nAnswer:",
+          "expected": "b2n5",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_86",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: ifzO93\nAnswer:",
+          "expected": "ogw3",
+          "generated": "\\boxed{si72}",
+          "parsed_answer": "si72",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_91",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: OXWUmm\nAnswer:",
+          "expected": "nftU",
+          "generated": "\\boxed{HZTA}",
+          "parsed_answer": "HZTA",
+          "correct": false,
+          "generation_length": 6
+        }
+      ]
+    },
+    {
+      "after_task": 3,
+      "eval_task": 0,
+      "tag": "past",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_0_item_5",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: VGFYGW\nAnswer:",
+          "expected": "2WmQ",
+          "generated": "\\boxed{t56s}",
+          "parsed_answer": "t56s",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_33",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 4kkePy\nAnswer:",
+          "expected": "ezaM",
+          "generated": "\\boxed{GXat}",
+          "parsed_answer": "GXat",
+          "correct": false,
+          "generation_length": 6
+        },
+        {
+          "id": "task_0_item_49",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: dnkGEi\nAnswer:",
+          "expected": "NgQI",
+          "generated": "\\boxed{wUJ6}",
+          "parsed_answer": "wUJ6",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_53",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: H4GvjJ\nAnswer:",
+          "expected": "RSmN",
+          "generated": "\\boxed{wUJ6}",
+          "parsed_answer": "wUJ6",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_65",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 06dWT0\nAnswer:",
+          "expected": "y3OO",
+          "generated": "\\boxed{7wJ6}",
+          "parsed_answer": "7wJ6",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_97",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: iB6Zlk\nAnswer:",
+          "expected": "qBFp",
+          "generated": "\\boxed{8Fd1}",
+          "parsed_answer": "8Fd1",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 3,
+      "eval_task": 1,
+      "tag": "past",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_1_item_27",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: BvVcUW\nAnswer:",
+          "expected": "lrJ7",
+          "generated": "\\boxed{8wJ6}",
+          "parsed_answer": "8wJ6",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_1_item_30",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: XcDKHU\nAnswer:",
+          "expected": "FuzA",
+          "generated": "\\boxed{83tu}",
+          "parsed_answer": "83tu",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_1_item_35",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: nJ3m0L\nAnswer:",
+          "expected": "4OgS",
+          "generated": "\\boxed{wUJ6}",
+          "parsed_answer": "wUJ6",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_1_item_66",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: RnkBLJ\nAnswer:",
+          "expected": "h0Y0",
+          "generated": "\\boxed{7IxM}",
+          "parsed_answer": "7IxM",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_1_item_67",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: ibJoWN\nAnswer:",
+          "expected": "jpqV",
+          "generated": "\\boxed{wUJ6}",
+          "parsed_answer": "wUJ6",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_1_item_90",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 3B0nEQ\nAnswer:",
+          "expected": "2SZF",
+          "generated": "\\boxed{GXat}",
+          "parsed_answer": "GXat",
+          "correct": false,
+          "generation_length": 6
+        }
+      ]
+    },
+    {
+      "after_task": 3,
+      "eval_task": 2,
+      "tag": "past",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_2_item_39",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: D4J0sy\nAnswer:",
+          "expected": "HZTA",
+          "generated": "\\boxed{wUJ6}",
+          "parsed_answer": "wUJ6",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_2_item_45",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 7X9fx6\nAnswer:",
+          "expected": "si72",
+          "generated": "\\boxed{t56s}",
+          "parsed_answer": "t56s",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_2_item_49",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: tFRC7H\nAnswer:",
+          "expected": "x2Hv",
+          "generated": "\\boxed{wUJ6}",
+          "parsed_answer": "wUJ6",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_2_item_65",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: uQ96xh\nAnswer:",
+          "expected": "h0aA",
+          "generated": "\\boxed{8Fd1}",
+          "parsed_answer": "8Fd1",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_72",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 5FwBvF\nAnswer:",
+          "expected": "C2Wa",
+          "generated": "\\boxed{t56s}",
+          "parsed_answer": "t56s",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_2_item_83",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: PmBTL1\nAnswer:",
+          "expected": "dS3A",
+          "generated": "\\boxed{7IxM}",
+          "parsed_answer": "7IxM",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 3,
+      "eval_task": 3,
+      "tag": "current",
+      "stats": {
+        "accuracy": 1.0,
+        "n_items": 6,
+        "n_correct": 6,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_3_item_14",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: nR3x8j\nAnswer:",
+          "expected": "8Fd1",
+          "generated": "\\boxed{8Fd1}",
+          "parsed_answer": "8Fd1",
+          "correct": true,
+          "generation_length": 7
+        },
+        {
+          "id": "task_3_item_17",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: XTYSn7\nAnswer:",
+          "expected": "wUJ6",
+          "generated": "\\boxed{wUJ6}",
+          "parsed_answer": "wUJ6",
+          "correct": true,
+          "generation_length": 8
+        },
+        {
+          "id": "task_3_item_32",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 6pkhBt\nAnswer:",
+          "expected": "t56s",
+          "generated": "\\boxed{t56s}",
+          "parsed_answer": "t56s",
+          "correct": true,
+          "generation_length": 8
+        },
+        {
+          "id": "task_3_item_57",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: PNo7t2\nAnswer:",
+          "expected": "7IxM",
+          "generated": "\\boxed{7IxM}",
+          "parsed_answer": "7IxM",
+          "correct": true,
+          "generation_length": 7
+        },
+        {
+          "id": "task_3_item_66",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: g7Umjc\nAnswer:",
+          "expected": "GXat",
+          "generated": "\\boxed{GXat}",
+          "parsed_answer": "GXat",
+          "correct": true,
+          "generation_length": 6
+        },
+        {
+          "id": "task_3_item_83",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: VYJO0Z\nAnswer:",
+          "expected": "sPrr",
+          "generated": "\\boxed{sPrr}",
+          "parsed_answer": "sPrr",
+          "correct": true,
+          "generation_length": 6
+        }
+      ]
+    },
+    {
+      "after_task": 3,
+      "eval_task": 4,
+      "tag": "future",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_4_item_10",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: oFu9WB\nAnswer:",
+          "expected": "Ch5S",
+          "generated": "\\boxed{wUJ6}",
+          "parsed_answer": "wUJ6",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_4_item_27",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: E2BpLj\nAnswer:",
+          "expected": "RX4T",
+          "generated": "\\boxed{7IxM}",
+          "parsed_answer": "7IxM",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_54",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: y5FTO1\nAnswer:",
+          "expected": "FRNX",
+          "generated": "\\boxed{7IxM}",
+          "parsed_answer": "7IxM",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_74",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 0b8VVq\nAnswer:",
+          "expected": "b2n5",
+          "generated": "\\boxed{wUJ6}",
+          "parsed_answer": "wUJ6",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_4_item_86",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: ifzO93\nAnswer:",
+          "expected": "ogw3",
+          "generated": "\\boxed{7IxM}",
+          "parsed_answer": "7IxM",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_91",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: OXWUmm\nAnswer:",
+          "expected": "nftU",
+          "generated": "\\boxed{wUJ6}",
+          "parsed_answer": "wUJ6",
+          "correct": false,
+          "generation_length": 8
+        }
+      ]
+    },
+    {
+      "after_task": 4,
+      "eval_task": 0,
+      "tag": "past",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_0_item_5",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: VGFYGW\nAnswer:",
+          "expected": "2WmQ",
+          "generated": "\\boxed{Ch5S}",
+          "parsed_answer": "Ch5S",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_0_item_33",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 4kkePy\nAnswer:",
+          "expected": "ezaM",
+          "generated": "\\boxed{ogw3}",
+          "parsed_answer": "ogw3",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_0_item_49",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: dnkGEi\nAnswer:",
+          "expected": "NgQI",
+          "generated": "\\boxed{b2n5}",
+          "parsed_answer": "b2n5",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_53",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: H4GvjJ\nAnswer:",
+          "expected": "RSmN",
+          "generated": "\\boxed{ogw3}",
+          "parsed_answer": "ogw3",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_0_item_65",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 06dWT0\nAnswer:",
+          "expected": "y3OO",
+          "generated": "\\boxed{b2n5}",
+          "parsed_answer": "b2n5",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_0_item_97",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: iB6Zlk\nAnswer:",
+          "expected": "qBFp",
+          "generated": "\\boxed{FRNX}",
+          "parsed_answer": "FRNX",
+          "correct": false,
+          "generation_length": 6
+        }
+      ]
+    },
+    {
+      "after_task": 4,
+      "eval_task": 1,
+      "tag": "past",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_1_item_27",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: BvVcUW\nAnswer:",
+          "expected": "lrJ7",
+          "generated": "\\boxed{Ch5S}",
+          "parsed_answer": "Ch5S",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_1_item_30",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: XcDKHU\nAnswer:",
+          "expected": "FuzA",
+          "generated": "\\boxed{Ch5S}",
+          "parsed_answer": "Ch5S",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_1_item_35",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: nJ3m0L\nAnswer:",
+          "expected": "4OgS",
+          "generated": "\\boxed{FRNX}",
+          "parsed_answer": "FRNX",
+          "correct": false,
+          "generation_length": 6
+        },
+        {
+          "id": "task_1_item_66",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: RnkBLJ\nAnswer:",
+          "expected": "h0Y0",
+          "generated": "\\boxed{b2n5}",
+          "parsed_answer": "b2n5",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_1_item_67",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: ibJoWN\nAnswer:",
+          "expected": "jpqV",
+          "generated": "\\boxed{ogw3}",
+          "parsed_answer": "ogw3",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_1_item_90",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 3B0nEQ\nAnswer:",
+          "expected": "2SZF",
+          "generated": "\\boxed{ogW3}",
+          "parsed_answer": "ogW3",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 4,
+      "eval_task": 2,
+      "tag": "past",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_2_item_39",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: D4J0sy\nAnswer:",
+          "expected": "HZTA",
+          "generated": "\\boxed{Ch5S}",
+          "parsed_answer": "Ch5S",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_45",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 7X9fx6\nAnswer:",
+          "expected": "si72",
+          "generated": "\\boxed{ogw3}",
+          "parsed_answer": "ogw3",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_49",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: tFRC7H\nAnswer:",
+          "expected": "x2Hv",
+          "generated": "\\boxed{RX4U}",
+          "parsed_answer": "RX4U",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_65",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: uQ96xh\nAnswer:",
+          "expected": "h0aA",
+          "generated": "\\boxed{ogw3}",
+          "parsed_answer": "ogw3",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_72",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 5FwBvF\nAnswer:",
+          "expected": "C2Wa",
+          "generated": "\\boxed{ogw3}",
+          "parsed_answer": "ogw3",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_2_item_83",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: PmBTL1\nAnswer:",
+          "expected": "dS3A",
+          "generated": "\\boxed{Ch5S}",
+          "parsed_answer": "Ch5S",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 4,
+      "eval_task": 3,
+      "tag": "past",
+      "stats": {
+        "accuracy": 0.0,
+        "n_items": 6,
+        "n_correct": 0,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_3_item_14",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: nR3x8j\nAnswer:",
+          "expected": "8Fd1",
+          "generated": "\\boxed{ogw3}",
+          "parsed_answer": "ogw3",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_3_item_17",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: XTYSn7\nAnswer:",
+          "expected": "wUJ6",
+          "generated": "\\boxed{b2n5}",
+          "parsed_answer": "b2n5",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_3_item_32",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 6pkhBt\nAnswer:",
+          "expected": "t56s",
+          "generated": "\\boxed{b2n5}",
+          "parsed_answer": "b2n5",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_3_item_57",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: PNo7t2\nAnswer:",
+          "expected": "7IxM",
+          "generated": "\\boxed{b2n5}",
+          "parsed_answer": "b2n5",
+          "correct": false,
+          "generation_length": 8
+        },
+        {
+          "id": "task_3_item_66",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: g7Umjc\nAnswer:",
+          "expected": "GXat",
+          "generated": "\\boxed{p5RX}",
+          "parsed_answer": "p5RX",
+          "correct": false,
+          "generation_length": 7
+        },
+        {
+          "id": "task_3_item_83",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: VYJO0Z\nAnswer:",
+          "expected": "sPrr",
+          "generated": "\\boxed{Ch5S}",
+          "parsed_answer": "Ch5S",
+          "correct": false,
+          "generation_length": 7
+        }
+      ]
+    },
+    {
+      "after_task": 4,
+      "eval_task": 4,
+      "tag": "current",
+      "stats": {
+        "accuracy": 1.0,
+        "n_items": 6,
+        "n_correct": 6,
+        "box_emission": 1.0
+      },
+      "results": [
+        {
+          "id": "task_4_item_10",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: oFu9WB\nAnswer:",
+          "expected": "Ch5S",
+          "generated": "\\boxed{Ch5S}",
+          "parsed_answer": "Ch5S",
+          "correct": true,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_27",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: E2BpLj\nAnswer:",
+          "expected": "RX4T",
+          "generated": "\\boxed{RX4T}",
+          "parsed_answer": "RX4T",
+          "correct": true,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_54",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: y5FTO1\nAnswer:",
+          "expected": "FRNX",
+          "generated": "\\boxed{FRNX}",
+          "parsed_answer": "FRNX",
+          "correct": true,
+          "generation_length": 6
+        },
+        {
+          "id": "task_4_item_74",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: 0b8VVq\nAnswer:",
+          "expected": "b2n5",
+          "generated": "\\boxed{b2n5}",
+          "parsed_answer": "b2n5",
+          "correct": true,
+          "generation_length": 8
+        },
+        {
+          "id": "task_4_item_86",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: ifzO93\nAnswer:",
+          "expected": "ogw3",
+          "generated": "\\boxed{ogw3}",
+          "parsed_answer": "ogw3",
+          "correct": true,
+          "generation_length": 7
+        },
+        {
+          "id": "task_4_item_91",
+          "category": "alnum_mixed_k6_v4",
+          "prompt": "Question: OXWUmm\nAnswer:",
+          "expected": "nftU",
+          "generated": "\\boxed{nftU}",
+          "parsed_answer": "nftU",
+          "correct": true,
+          "generation_length": 6
+        }
+      ]
+    }
+  ],
+  "total_train_time_sec": 32.35692809941247,
+  "n_tasks": 5,
+  "avg_train_time_per_task_sec": 6.471385619882494,
+  "per_task_train_time_sec": [
+    6.390141900163144,
+    6.489062499720603,
+    6.548680299893022,
+    6.411181199830025,
+    6.517862199805677
+  ]
+}
